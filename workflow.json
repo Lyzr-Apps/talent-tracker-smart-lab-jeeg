@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Project Requirements",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "team_match_agent",
+      "type": "Agent",
+      "label": "Team Match Advisor Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Ranked Recommendations",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "team_match_agent"
+    },
+    {
+      "source": "team_match_agent",
+      "target": "output_node"
+    }
+  ]
+}

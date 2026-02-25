@@ -1,0 +1,42 @@
+{
+  "agent_name": "Team Match Advisor Agent",
+  "agent_id": "699ebb107993f7359c99725a",
+  "description": "Analyzes incoming project requirements against team member profiles stored in knowledge base. Performs semantic matching on skills, domain expertise, experience level, and availability. Returns a ranked list of best-fit team members with match percentage and detailed reasoning for each recommendation.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommendations": [
+      {
+        "member_name": "string",
+        "current_role": "string",
+        "match_score": "number",
+        "matching_skills": [
+          "string"
+        ],
+        "availability_status": "string",
+        "reasoning": "string"
+      }
+    ],
+    "summary": "string",
+    "total_matches_found": "number",
+    "search_criteria": "string"
+  },
+  "example_response": {
+    "recommendations": [
+      {
+        "member_name": "sample string",
+        "current_role": "sample string",
+        "match_score": 0,
+        "matching_skills": [
+          "sample string"
+        ],
+        "availability_status": "sample string",
+        "reasoning": "sample string"
+      }
+    ],
+    "summary": "sample string",
+    "total_matches_found": 0,
+    "search_criteria": "sample string"
+  }
+}

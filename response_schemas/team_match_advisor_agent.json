@@ -1,0 +1,24 @@
+{
+  "agent_name": "Team Match Advisor Agent",
+  "agent_id": "699ebb107993f7359c99725a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_knowledge_base": true,
+  "rag_id": "699ebaecb45a5c2df190a1ea",
+  "has_module_outputs": false,
+  "response_schema": {
+    "recommendations": [
+      {
+        "member_name": "string",
+        "current_role": "string",
+        "match_score": "number (0-100)",
+        "matching_skills": ["string"],
+        "availability_status": "string (Available | Partially Available | Unavailable)",
+        "reasoning": "string"
+      }
+    ],
+    "summary": "string",
+    "total_matches_found": "number",
+    "search_criteria": "string"
+  }
+}
